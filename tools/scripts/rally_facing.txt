@@ -1,0 +1,24 @@
+# A WHERE A STRANGER LOOKS ADJACENT MUST RALLY HIM -- checkpoint 1's "nothing
+# happens". Seed 7, FELLSCAR in the WHITE SEA, a river-tide low coast with an
+# 8 m hypertidal tide.
+#
+# RE-AUTHORED 2026-09-29: the restored cells moved seed 7's drop from HALMERE
+# to FELLSCAR. The leader wakes at 49,46; stranger 1 wakes at 39,71 and mills
+# to 40,69 before the leader is within the three tiles that hold him still,
+# so the walk is authored to where he STOPS rather than to where he
+# woke. tools/walkpath.py --face.
+#
+# RE-AUTHORED 2026-11-09 for the small-stones land: the leader wakes at 43,34 and
+# stranger 1 at 93,29, and the walk is to 92,29 beside him.
+#
+# RALLY IS THE FIRST ITEM HERE, NOT THE SECOND: this ground will not take a
+# camp, so the HERE menu is RALLY/DESIGNATE/LIGHT FIRE. That is the menu
+# reading its own ground, and the script takes the first item
+# rather than assuming a fixed position in the list.
+_*2,A,_*2,A,_*2
+UP,_*3,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,DOWN,_*3,DOWN,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17
+_*6
+# HERE: RALLY / DESIGNATE / LIGHT FIRE
+A,_*6
+A,_*6
+_*10

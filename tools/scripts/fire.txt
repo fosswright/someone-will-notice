@@ -1,0 +1,35 @@
+# THE FIRE IS THE BASELINE, PLAYED IN ONE MINUTE. Seed 7, FELLSCAR.
+#
+# THE CLAIM THIS SCRIPT IS: a fire can be lit the FIRST EVENING, with no camp,
+# no blueprint and no supply phase -- a few wood and dry ground. The leader
+# walks to the nearest tree, fells it himself (which puts the three
+# wood in his hands), turns round and lights it. Nothing else has happened
+# yet: no camp is placed, nobody has been rallied, and the colony has no
+# stockpile.
+#
+# HAND-AUTHORED rather than recorded, and that is deliberate. The autoplayer
+# lights a fire when it happens to have the wood, which is late and depends on
+# the run; this asserts the MECHANISM, which is what a gate is for. The walk
+# came from tools/walkpath.py --face; the tree is at 38,32. Re-walked for the small-stones
+# land, which moved the leader's wake to 43,34.
+#
+# NEW, the waking card, then 4x so the felling does not take a real minute.
+# THE X CYCLE GAINED A STEP (1x -> 2x -> 4x -> 1x): two presses now,
+# not one, to land on 4x.
+_*2,A,_*2,A,_*4
+X,_*2,X,_*2
+UP,_*3,UP,_*17,UP,_*17,LEFT,_*3,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17
+# HERE: CHOP is the first item where he faces a tree
+A,_*6
+A,_*6
+# felling it: SIM_CHOP_WORK blows at SIM_CHOP_BLOW_EVERY, and the yield goes
+# into his hands because nobody hauls for the leader
+_*900
+# turn away from the stump: a fire wants bare ground
+UP,_*3
+A,_*6
+# HERE: LIGHT FIRE / DROP WOOD / MARK WORK -- the first. No BUILD CAMP: the
+# colony is nowhere near ready for one.
+_*4,_*3,_*4,A,_*6
+# it burns
+_*600

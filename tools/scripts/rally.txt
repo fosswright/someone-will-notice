@@ -1,0 +1,32 @@
+# RE-AUTHORED 2026-11-09 for the small-stones land, on SEED 3 (was 218): the land
+# change reshuffled where the strangers wake, and on 218 the nearest is 66 tiles
+# from the leader, too far to walk in this script's frames. On seed 3 (OSKSKAW,
+# the SLOW GULF) the leader wakes at 51,61 and stranger 1 at 70,64.
+#
+# The older notes below are for seed 218 and are kept for the shape of the script.
+#
+# RE-AUTHORED AGAIN 2026-09-20: the colony is THREE, so the stranger
+# this script walked to (6 of 7) does not exist. On seed 218 the leader still
+# wakes at 87,52; stranger 1 wakes at 68,59 and this is the walk to him.
+#
+# Seed 218, re-authored 2026-09-20 for the shore-profile chunk: the marsh is a
+# ramp now, not a shelf, so the ground moved under every generated island and
+# the old walk to GARNMERE's stranger led nowhere. The colony still wakes on
+# GARNMERE in the COLD SOUND -- a river-tide low coast, 22 m of relief over a
+# 7 m macro tide -- and the leader now wakes at 87,52 with stranger 6 at 91,70.
+#
+# NEW, the waking card, walk to him and RALLY. By tick 34 he has run from the
+# water to 65,61, and the walk goes to 66,61 over ground above the line (band 6
+# and up) until the high at tick 702.
+_*2,A,_*2,A,_*2
+# At 1x: high water comes at tick 702 on this island, and this ground (band 6)
+# has to be walked before it goes under. A tap a tile is 24 ticks a tile at 4x.
+_*6
+DOWN,_*17,DOWN,_*17,DOWN,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17
+A,_*6
+# HERE: RALLY is the first item (no BUILD CAMP until the colony is ready).
+_*4
+A,_*6
+_*30
+# room for an injected shout's pan
+_*40

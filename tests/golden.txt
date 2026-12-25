@@ -1,0 +1,4 @@
+seed 7 island -1 ticks 12000 sim A7F384BD world 42B8054A
+seed 27 island -1 ticks 12000 sim ED50BE82 world 96BA7680
+seed 7 island 0 ticks 12000 sim 66F5CA05 world 97955ED9
+seed 218 island -1 ticks 12000 sim 92E05BB4 world 4376D769

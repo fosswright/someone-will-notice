@@ -1,0 +1,38 @@
+# drown_follower: seed 7, FELLSCAR, HAND-AUTHORED. drown_succession with no
+# order given: the leader rallies the stranger and walks out onto the low
+# flats; the man he rallied keeps by him, a few steps off, and lives, and the
+# lead passes to him.
+#
+# THE CLAIM THIS SCRIPT IS: following is loyalty and not a death sentence. A
+# rallied man with no role and no order keeps near the leader, and the rally
+# says so ("{NAME} FOLLOWS YOU.") once his own words have cleared. Nobody
+# orders him off, so he trails the leader out to the 87,73 bar and stands three
+# steps up it, on ground the neap doesn't reach. The leader, who is never
+# moved, is cut off and drowns on the bar at 3,997, on the neap flood this
+# island's first day brings; the lead passes to the follower (SUCCEEDED,
+# "TORTHE LEADS NOW.") and no end card shows. Nothing is injected.
+#
+# The inputs are drown_succession's without its roles screen (SELECT, R1, A
+# DIG, B): the same walk to 87,73 starts 20 frames sooner.
+#
+# RE-AUTHORED 2026-11-09 for the small-stones land: the leader wakes at 43,34, the
+# stranger stands at about 92,29, and the walk to the 87,73 bar starts from there.
+#
+# NEW, the waking card, then rally_facing's walk and RALLY (HERE: RALLY is
+# the first item where the stranger is faced).
+_*2,A,_*2,A,_*2
+UP,_*3,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,DOWN,_*3,DOWN,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17
+_*6
+A,_*6
+A,_*6
+_*10
+# Wait out the ebb at 1x, then walk over ground the low leaves dry (band 3 and up).
+_*1100
+UP,_*3,UP,_*17,LEFT,_*3,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,DOWN,_*3,DOWN,_*17,DOWN,_*17,LEFT,_*3,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,DOWN,_*3,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,UP,_*3,UP,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,UP,_*3,UP,_*17
+_*10
+# 4x to wait for the flood; the critical shout drops it to 1x and nobody
+# presses X again. The leader goes under at tick 3,997 and the lead passes to the follower.
+X,_*2,X,_*2
+_*7000
+# The card that says so holds the world until A.
+A,_*5599

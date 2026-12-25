@@ -1,0 +1,23 @@
+Other people's work in and around Someone Will Notice
+
+The game itself is Copyright (C) 2026 Fosswright: LICENSE.txt, LICENSE-ART.txt
+and COPYRIGHT.txt. These parts are not ours.
+
+SDL 2.32.10 (Windows and Linux downloads)
+  The window, sound and gamepads. Shipped as SDL2.dll or lib/libSDL2-2.0.so.0,
+  unchanged. zlib licence: SDL2-LICENSE.txt. https://libsdl.org
+
+mingw-w64 runtime and winpthreads (Windows download)
+  Small parts are built into the program by the compiler. Zope Public License
+  2.1, MIT and public domain: MINGW-W64-LICENSES.txt.
+  https://www.mingw-w64.org
+
+GCC runtime library (every download)
+  Small parts are built into the program by the compiler, under the GNU General
+  Public License 3 with the GCC Runtime Library Exception. https://gcc.gnu.org
+
+GNU C Library (Linux and Miyoo downloads)
+  Not included. The game uses the copy already on the machine. It is under the
+  GNU Lesser General Public License 2.1 or later; the few start-up lines the
+  compiler adds come with permission to be linked into any program.
+  https://www.gnu.org/software/libc

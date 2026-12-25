@@ -1,0 +1,52 @@
+#!/bin/sh
+# Standalone Ports Script Template
+
+# main configuration :
+GameName="Someone Will Notice"
+GameDir="SomeoneWillNotice"
+GameExecutable="notice"
+GameDataFile="sprites16.bin"
+KillAudioserver=0
+PerformanceMode=1
+
+# specific to this port :
+Arguments=""
+
+# ---------------------------------------------------------------------------
+# Someone Will Notice additions. Two things must be undone however this script ends:
+#   - the MENU-disable flag (left behind, MENU is dead system-wide), and
+#   - MainUI's SIGSTOP (left behind, the screen is frozen).
+# The launcher is backgrounded and waited on because ash defers a trapped
+# signal until a foreground child exits.
+# GameDataFile must be a bare filename: the presence check is
+# `find "$GameDir" -maxdepth 2 -iname "$GameDataFile"` (assets/sprites16.bin).
+# ---------------------------------------------------------------------------
+
+LOG=/mnt/SDCARD/Roms/PORTS/Games/SomeoneWillNotice/launch.log
+exec >"$LOG" 2>&1   # truncate per launch
+echo "=== launch $(date) ==="
+echo "MainUI at script start: $(pidof MainUI || echo NONE)"
+echo "keymon at script start: $(pidof keymon || echo NONE)"
+
+MAINUI_PID=`pidof MainUI`
+CHILD=""
+
+cleanup() {
+	rm -f /tmp/disable_menu_button
+	[ -n "$CHILD" ] && kill -TERM "$CHILD" 2>/dev/null
+	killall notice 2>/dev/null
+	[ -n "$MAINUI_PID" ] && kill -CONT "$MAINUI_PID" 2>/dev/null
+}
+trap cleanup EXIT INT TERM HUP
+
+rm -f /tmp/disable_menu_button
+touch /tmp/disable_menu_button
+[ -n "$MAINUI_PID" ] && kill -STOP "$MAINUI_PID"
+
+# running command line :
+/mnt/SDCARD/Emu/PORTS/launch_standalone.sh "$GameName" "$GameDir" "$GameExecutable" "$Arguments" "$GameDataFile" "$KillAudioserver" "$PerformanceMode" &
+CHILD=$!
+wait "$CHILD"
+echo "launcher rc=$?"
+echo "MainUI at script end: $(pidof MainUI || echo NONE)"
+echo "=== end ==="

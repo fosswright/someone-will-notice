@@ -1,0 +1,50 @@
+Someone Will Notice
+Three people wake on a tidal island with nothing. Keep them alive.
+
+This is an early access version. It can be played from the first day to the
+morning after the storm, and on from there. More is planned, and few people have
+played it yet. New versions will open the colony you have now.
+Earlier versions ran on a Miyoo Mini Plus. This one has been tested on a
+computer only, so it may run slower or sound different there.
+
+Before you start
+This build is for a Miyoo Mini Plus running OnionOS with the Ports collection
+installed (the folder Roms/PORTS on the SD card).
+
+Install
+1. Power off the Miyoo and take out the SD card.
+2. Put the card in your computer.
+3. Unzip this file at the root of the SD card, so that the Roms folder in the
+   zip merges with the Roms folder on the card. Allow it to overwrite when asked.
+4. INSTALL.txt is also unzipped to the card root. You can delete it.
+5. Eject the card, put it back in the Miyoo and power on.
+
+Start
+Open Ports, then Simulation, then Someone Will Notice. If the list does not show it,
+refresh the game list from the OnionOS menu or restart the device.
+The D-pad walks and A acts. START shows the other buttons.
+
+Update
+Unzip the newer zip over the old install. Your saves are kept.
+
+Saves
+The game saves by itself: about once a minute, at each high water, when you
+quit, and when you power off. Choose CONTINUE on the title screen to carry on.
+The game writes save.dat, chronicle.bin, settings.txt and a launch.log in its own
+folder: Roms/PORTS/Games/SomeoneWillNotice on the SD card. Keep chronicle.bin.
+Deleting it resets the chronicle. settings.txt remembers MUSIC OFF.
+
+Remove
+Delete these from the SD card: the folder Roms/PORTS/Games/SomeoneWillNotice, the
+file Roms/PORTS/Shortcuts/Simulation/Someone Will Notice.port and the picture
+Roms/PORTS/Imgs/Someone Will Notice.png. This also
+deletes your saves. Copy save.dat and chronicle.bin out first if you want them.
+
+The game doesn't use the network.
+Made with AI tools.
+
+Licence
+Someone Will Notice is free software. Copyright (C) 2026 Fosswright. The code is under
+the GNU General Public License, version 3 or later. The art, sound, music and
+text are under Creative Commons Attribution-ShareAlike 4.0. The full texts are
+in the game folder: LICENSE.txt, LICENSE-ART.txt and COPYRIGHT.txt.

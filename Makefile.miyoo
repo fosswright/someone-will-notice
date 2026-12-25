@@ -1,0 +1,27 @@
+# Cross build for the Miyoo Mini. Runs INSIDE the toolchain container; driven
+# by `make device`. One compiler call, so every header is a prerequisite.
+
+VERSION := $(shell cat VERSION)
+CC      := $(CROSS_COMPILE)gcc
+DEVBIN  := build/device/notice
+
+WARN  := -std=c99 -Wall -Wextra -Werror -Wshadow -Wconversion -Wsign-conversion \
+         -Wcast-align -Wstrict-prototypes -Wmissing-prototypes -fno-common
+POSIX := -D_POSIX_C_SOURCE=200809L
+DEFS  := -DTW_PRODUCT_VERSION=\"$(VERSION)\" -DTW_AUDIO_MIYOO
+ARCH  := -Os -marm -mtune=cortex-a7 -mfpu=neon-vfpv4 -mfloat-abi=hard \
+         -march=armv7ve+simd
+
+DIRS    := src/game src/render src/ui src/audio src/core src/sim src/chronicle
+# The device backend only: plat_headless.c and plat_sdl.c are host backends.
+DEV_SRC := $(wildcard $(addsuffix /*.c,$(DIRS))) src/platform/plat_fbdev.c src/platform/plat_audio_miyoo.c
+DEV_HDR := $(wildcard $(addsuffix /*.h,$(DIRS) src/platform))
+DEV_INC := $(addprefix -I,$(DIRS) src/platform)
+
+all: $(DEVBIN)
+
+$(DEVBIN): $(DEV_SRC) $(DEV_HDR) VERSION Makefile.miyoo
+	@mkdir -p $(dir $@)
+	$(CC) $(ARCH) $(WARN) $(POSIX) $(DEFS) $(DEV_INC) $(DEV_SRC) -o $@
+
+.PHONY: all

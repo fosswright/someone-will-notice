@@ -1,0 +1,9 @@
+# Seed 1234, zoomed in (L1): drown.txt's walk, for the art rather than the
+# drowning. The leader crosses the sediment levees below the marsh, stands on
+# the clay bar at 14,73 and waits at 16x while the spring tide fills the
+# creeks around him. Shots: the banks dry, then a splash at his feet
+# (make shot: flats_near; flats_far is the same walk at the default zoom).
+_*2,A,_*2,A,_*4,L1,_*6,X,_*2
+DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17
+DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17
+_*3,X,_*600

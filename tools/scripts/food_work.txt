@@ -1,0 +1,14 @@
+# Seed 1234: the leader GATHERs the samphire at 13,66 below his spawn, then
+# walks down to the cockle bed at 14,69 and RAKEs it: the stooped pick, the
+# rake, the picked and raked beds, the food in his hands (make shot: food_*).
+_*2,A,_*2,A,_*4
+# to the samphire
+LEFT,_*3,LEFT,_*17,DOWN,_*3,DOWN,_*17,DOWN,_*17
+# HERE: GATHER, and the whole of it (240 ticks)
+A,_*6,A,_*6
+_*780
+# to the cockle bed
+DOWN,_*17,LEFT,_*3,LEFT,_*17,DOWN,_*3,DOWN,_*17,DOWN,_*17,DOWN,_*17,RIGHT,_*3,RIGHT,_*17
+# HERE: RAKE, and the whole of it (320 ticks)
+A,_*6,A,_*6
+_*1020

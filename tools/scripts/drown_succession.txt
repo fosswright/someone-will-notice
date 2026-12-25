@@ -1,0 +1,48 @@
+# drown_succession: seed 7, FELLSCAR, HAND-AUTHORED. The leader rallies the
+# stranger, leaves him on high ground, walks out onto the low flats and is
+# drowned by the first flood. The lead passes to the man he rallied.
+#
+# THE CLAIM THIS SCRIPT IS: a leader's drowning does not end the run when he
+# has found someone. The sim shouts WAY_HOME_CLOSING while he is dry,
+# says CUT_OFF once the water has closed round him, drowns him (tick 3,997),
+# and on that tick passes the lead on: "{NAME} LEADS NOW." once the death's
+# shout has cleared, and no end card. Nothing is injected.
+#
+# SEED 7 rather than drown's 27: seed 27's strangers wake 76 and 88 tiles from
+# the leader, so a rally there eats the first flood's lead time. Here the
+# rally is rally_facing's (stranger 1 stops at 40,69, joins at tick 192), and
+# 87,73, 52 tiles on, is a band-4 bar ringed by lower ground. This island wakes
+# on the ebb of a spring whose high water was before the run, so the first
+# flood it sees is a neap, low 3 at tick 792 and high 6 at 3,897. It is deep on
+# that bar and there is nowhere higher to climb.
+#
+# THE ROLE KEEPS HIM ASHORE. A rallied man with no role and no order keeps to
+# the leader's side, so without one he walks out too and drowns on the same
+# tick (FALL_ALL). SELECT opens the person page, Y
+# turns to work, R1 moves to him, A gives him DIG; with no digging to do he stands at 40,69,
+# above the spring high, and is still there when the run ends.
+#
+# RE-AUTHORED 2026-11-09 for the small-stones land: the leader wakes at 43,34, the
+# stranger stands at about 92,29, and the walk to the 87,73 bar starts from there.
+#
+# NEW, the waking card, then rally_facing's walk and RALLY (HERE: RALLY is
+# the first item where the stranger is faced).
+_*2,A,_*2,A,_*2
+UP,_*3,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,DOWN,_*3,DOWN,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17
+_*6
+A,_*6
+A,_*6
+_*10
+# SELECT: the person; Y: work; R1: the rallied man; A: DIG; B: back to the map.
+SELECT,_*2,Y,_*3,R1,_*3,A,_*3,B,_*4
+# Wait out the ebb at 1x, then walk over ground the low leaves dry (band 3 and up).
+_*1000
+UP,_*3,UP,_*17,LEFT,_*3,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,DOWN,_*3,DOWN,_*17,DOWN,_*17,LEFT,_*3,LEFT,_*17,LEFT,_*17,LEFT,_*17,LEFT,_*17,DOWN,_*3,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,UP,_*3,UP,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,UP,_*3,UP,_*17
+_*10
+# 4x to wait for the flood; the critical shout drops it to 1x and nobody
+# presses X again. He goes under at tick 3,997 and the lead passes; the run
+# goes on to about tick 6,000 once the card is read.
+X,_*2,X,_*2
+_*7000
+# The card that says so holds the world until A.
+A,_*5599

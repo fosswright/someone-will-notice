@@ -1,0 +1,1065 @@
+# first_tide: seed 7 at 4x, played by tools/autoplay.py
+# harness 07c7f2791a75 -- re-author with: make playtest-reauthor
+# NEW, the waking card
+_*2,A,_*2,A,_*4
+# speed 4x
+X,_*2,X,_*2
+LEFT,_*3
+# to stranger 1
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,DOWN*6,DOWN*3
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3
+# to stranger 1
+DOWN*3,LEFT*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3
+LEFT*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6
+DOWN*3
+RIGHT,_*3
+_*15
+A,_*6
+# HERE: RALLY
+A,_*6
+# rallied 1
+_*30
+LEFT,_*3
+# to stranger 2
+LEFT*3,LEFT*3,LEFT*3,DOWN*3,DOWN*6,DOWN*3
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,LEFT*3
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3
+# to stranger 2
+LEFT*3,LEFT*3,LEFT*3,DOWN*3,DOWN*6,DOWN*3
+LEFT*3,DOWN*3,DOWN*3,LEFT*3
+LEFT*3
+DOWN,_*3
+_*18
+A,_*6
+# HERE: RALLY
+A,_*6
+# rallied 2
+_*30
+UP,_*3
+# the camp site, for later
+UP*3,RIGHT*3,UP*6,UP*3,UP*6,UP*3,UP*6,RIGHT*3,RIGHT*6,RIGHT*3,UP*6,UP*3,UP*6,UP*3,UP*6,UP*3,UP*6,UP*3,UP*6,UP*3
+DOWN*3,RIGHT*3,RIGHT*6,UP*3,UP*6,UP*3,UP*6,UP*3,UP*6,UP*3,UP*6,UP*3,UP*6,UP*3,RIGHT*6,UP*3,UP*6,UP*3,UP*6,UP*3
+LEFT*3,UP*3,UP*3,UP*3,UP*6,LEFT*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3
+UP*3,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,RIGHT*3,RIGHT*6,UP*3,UP*3,UP*3
+UP*3,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,RIGHT*3,RIGHT*6,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+_*15
+DOWN,_*3
+# a stockpile below the camp site
+DOWN*3
+_*15
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,_*4
+A,_*6
+# VERB: STOCKPILE
+DOWN,_*3,A,_*6
+# CHOP at 47,52
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6
+RIGHT,_*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+A,_*6
+LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: CHOP
+DOWN,_*3,DOWN,_*3,A,_*6
+UP,_*3
+# CHOP at 56,46
+UP*3,UP*3,RIGHT*3,RIGHT*3,UP*6,UP*3,UP*3,UP*3
+RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+RIGHT*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: CHOP
+DOWN,_*3,DOWN,_*3,A,_*6
+LEFT,_*3
+# CHOP at 38,47
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3,LEFT*3,LEFT*3
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3,LEFT*3,LEFT*3
+LEFT*3,LEFT*3
+LEFT*3
+DOWN,_*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+A,_*6
+LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,_*4
+A,_*6
+# VERB: CHOP
+DOWN,_*3,DOWN,_*3,A,_*6
+# CHOP at 39,48
+DOWN*3
+_*15
+RIGHT,_*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: CHOP
+DOWN,_*3,DOWN,_*3,A,_*6
+UP,_*3
+# QUARRY at 41,44
+UP*3,UP*3,UP*3,UP*3,RIGHT*6,RIGHT*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: QUARRY
+DOWN,_*3,A,_*6
+UP,_*3
+_*15
+A,_*6
+# HERE: QUARRY
+A,_*6
+# working it
+_*150
+# working it
+_*150
+# working it
+_*150
+# working it
+_*150
+A,_*6
+# HERE: DROP
+DOWN,_*3,A,_*6
+LEFT,_*3
+# to the wood
+LEFT*3,LEFT*3,DOWN*3
+DOWN*3
+_*15
+A,_*6
+# HERE: PICK UP
+DOWN,_*3,A,_*6
+# for the game to name the next pile
+_*157
+RIGHT,_*3
+# the fire's place
+RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+_*15
+A,_*6
+# HERE: LIGHT FIRE
+DOWN,_*3,DOWN,_*3,A,_*6
+DOWN,_*3
+# GATHER at 57,48
+DOWN*3,DOWN*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3,RIGHT*3,RIGHT*3
+RIGHT*3,RIGHT*3
+RIGHT*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: GATHER
+DOWN,_*3,A,_*6
+LEFT,_*3
+# GATHER at 49,35
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,UP*3,UP*3,UP*3
+UP*3,UP*3,UP*3,UP*3,UP*6,UP*3,LEFT*3,LEFT*3
+LEFT*3,UP*3,UP*3,UP*3,UP*6
+RIGHT*3,UP*3
+RIGHT*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: GATHER
+DOWN,_*3,A,_*6
+DOWN,_*3
+# RAKE at 46,65
+DOWN*3,DOWN*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3,DOWN*3,DOWN*3
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,DOWN*3
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,DOWN*3
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,DOWN*3
+DOWN*3,DOWN*3,DOWN*3,RIGHT*3,DOWN*6
+RIGHT,_*3
+_*15
+B,_*3,B,_*3
+LEFT,_*3
+# RAKE at 44,66
+LEFT*3,LEFT*3
+DOWN,_*3
+_*15
+B,_*3,B,_*3
+LEFT,_*3
+# CHOP at 30,45
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3,LEFT*3,LEFT*3
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,UP*6,UP*3,UP*3,UP*3
+UP*3,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3
+UP*3,UP*3,UP*3,UP*3,LEFT*6,UP*3,UP*3,UP*3
+UP*3,LEFT*3,UP*3,UP*3,LEFT*6,UP*3
+UP*3
+_*18
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: CHOP
+DOWN,_*3,DOWN,_*3,A,_*6
+RIGHT,_*3
+# CHOP at 47,27
+RIGHT*3,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3
+UP*3,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3
+UP*3,UP*3,RIGHT*3,UP*3,RIGHT*6,RIGHT*3,RIGHT*3,RIGHT*3
+RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*3,UP*6,RIGHT*3,RIGHT*3,RIGHT*3
+RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+RIGHT*3
+UP,_*3
+_*15
+LEFT,_*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,_*4
+A,_*6
+# VERB: CHOP
+DOWN,_*3,DOWN,_*3,A,_*6
+DOWN,_*3
+# CHOP at 64,48
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,RIGHT*3
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,RIGHT*3,RIGHT*3
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,DOWN*3
+DOWN*3,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3,RIGHT*3,RIGHT*3
+RIGHT*3,RIGHT*3,RIGHT*3,DOWN*3,RIGHT*6,RIGHT*3,RIGHT*3
+DOWN,_*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,_*4
+A,_*6
+# VERB: CHOP
+DOWN,_*3,DOWN,_*3,DOWN,_*3,DOWN,_*3,A,_*6
+LEFT,_*3
+# out toward 54,52
+LEFT*3,LEFT*3,LEFT*6,LEFT*3,DOWN*6,LEFT*3
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,DOWN*3
+DOWN*3
+_*15
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: DIG
+A,_*6
+UP,_*3
+# DIG at 59,43
+UP*3,UP*3,UP*3,UP*3,UP*6,UP*3,RIGHT*3,UP*3
+RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*3
+RIGHT*3
+UP,_*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: DIG
+DOWN,_*3,A,_*6
+DOWN,_*3
+# out toward 46,48
+DOWN*3,LEFT*3,LEFT*6,LEFT*3,LEFT*6,DOWN*3
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,DOWN*6,DOWN*3
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6
+DOWN,_*3
+_*15
+LEFT,_*3
+# CUT at 46,48
+LEFT*3
+RIGHT,_*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: CUT
+A,_*6
+DOWN,_*3
+# to the water
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,DOWN*3,DOWN*6,RIGHT*3,RIGHT*3,RIGHT*3
+_*15
+A,_*6
+# HERE: DRINK
+DOWN,_*3,DOWN,_*3,A,_*6
+# drinking
+_*900
+UP,_*3
+# back to the camp site
+UP*3,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3,UP*6,LEFT*3,LEFT*3,UP*3
+UP*3,UP*3
+UP*3
+_*15
+# speed 16x
+X,_*2
+# 16x
+_*60
+A,_*6
+# HERE: SLEEP
+DOWN,_*3,DOWN,_*3,A,_*6
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# sleeping
+_*37
+# 16x
+_*60
+# speed 4x
+X,_*2,X,_*2,X,_*2
+DOWN,_*3
+# to the water
+DOWN*3,DOWN*3,DOWN*3,RIGHT*3,RIGHT*6,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3
+RIGHT,_*3
+_*15
+A,_*6
+# HERE: DRINK
+DOWN,_*3,DOWN,_*3,DOWN,_*3,A,_*6
+# drinking
+_*900
+DOWN,_*3
+# DIG at 56,65, himself
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,RIGHT*3,RIGHT*6,RIGHT*3,DOWN*3,RIGHT*3,RIGHT*6
+_*15
+A,_*6
+# HERE: DIG
+A,_*6
+# working it
+_*150
+LEFT,_*3
+# out toward 46,48
+LEFT*3,LEFT*3,UP*3,LEFT*3,LEFT*6,LEFT*3
+_*15
+LEFT*3,LEFT*3,UP*3,LEFT*3,LEFT*6,LEFT*3
+_*15
+LEFT*3,LEFT*3,UP*3,LEFT*3,LEFT*6,LEFT*3
+_*15
+LEFT*3,LEFT*3,UP*3,LEFT*3,LEFT*6,LEFT*3
+_*15
+LEFT*3,LEFT*3,UP*3,LEFT*3,LEFT*6,LEFT*3
+_*15
+LEFT*3,LEFT*3,UP*3,LEFT*3,LEFT*6,LEFT*3
+_*15
+LEFT*3,LEFT*3,UP*3,LEFT*3,LEFT*6,LEFT*3
+_*15
+LEFT*3,LEFT*3,UP*3,LEFT*3,LEFT*6,LEFT*3
+_*15
+LEFT*3,LEFT*3,UP*3,LEFT*3,LEFT*6,LEFT*3
+_*15
+LEFT*3,LEFT*3,UP*3,LEFT*3,LEFT*6,LEFT*3
+_*15
+LEFT*3,LEFT*3,UP*3,LEFT*3,LEFT*6,LEFT*3
+LEFT*3,LEFT*3,LEFT*3,UP*3,UP*6,UP*3
+LEFT*3,UP*3,UP*3,UP*3,UP*6,UP*3
+UP*3,UP*3,UP*3,UP*3,UP*6,UP*3
+UP*3,UP*3,UP*3
+_*15
+LEFT,_*3
+# CUT at 45,42
+LEFT*3,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3
+UP*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,_*4
+A,_*6
+# VERB: CUT
+A,_*6
+A,_*6
+# HERE: DROP
+DOWN,_*3,A,_*6
+DOWN,_*3
+# CUT at 43,42, himself
+DOWN*3,LEFT*3,LEFT*3
+LEFT*3
+UP,_*3
+_*15
+RIGHT,_*3
+_*15
+A,_*6
+# HERE: CUT
+A,_*6
+# working it
+_*150
+DOWN,_*3
+# back to the camp site
+DOWN*3,DOWN*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+_*15
+DOWN,_*3
+DOWN*3,DOWN*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+_*15
+DOWN,_*3
+DOWN*3,DOWN*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+LEFT*3
+RIGHT,_*3
+_*15
+DOWN,_*3
+# carrying, to the camp
+DOWN*3
+_*15
+_*15
+A,_*6
+# HERE: DROP
+DOWN,_*3,DOWN,_*3,DOWN,_*3,DOWN,_*3,A,_*6
+_*6
+A,_*6
+# HERE: EAT
+DOWN,_*3,DOWN,_*3,A,_*6
+# eating
+_*1200
+LEFT,_*3
+# the camp site
+LEFT*3
+_*15
+A,_*6
+# HERE: BUILD CAMP
+A,_*6
+# a stockpile below the camp
+LEFT*3,LEFT*3,DOWN*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,_*4
+A,_*6
+# VERB: STOCKPILE
+A,_*6
+# speed 16x
+X,_*2
+# 16x
+_*60
+# speed 4x
+X,_*2,X,_*2,X,_*2
+LEFT,_*3
+# to the water
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3
+_*15
+A,_*6
+# HERE: DRINK
+DOWN,_*3,DOWN,_*3,A,_*6
+# drinking
+_*900
+A,_*6
+# HERE: SLEEP
+DOWN,_*3,A,_*6
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# speed 16x
+X,_*2
+# 16x
+_*60
+# speed 4x
+X,_*2,X,_*2,X,_*2
+_*15
+A,_*6
+# HERE: DRINK
+DOWN,_*3,A,_*6
+# drinking
+_*900
+LEFT,_*3
+# QUARRY at 34,44
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,UP*6,UP*3,UP*3,UP*3
+UP*3,UP*3,UP*3,UP*3,LEFT*6,UP*3,UP*3,UP*3
+UP*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: QUARRY
+DOWN,_*3,A,_*6
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+LEFT,_*3
+# out toward 22,51
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3
+LEFT*3,LEFT*3,LEFT*3,UP*3,LEFT*6,LEFT*3
+LEFT*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3
+DOWN*3,DOWN*3,DOWN*3
+DOWN*3
+LEFT,_*3
+_*15
+UP,_*3
+_*15
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: RAKE
+DOWN,_*3,A,_*6
+LEFT,_*3
+# RAKE at 12,55
+LEFT*3,LEFT*3,LEFT*3,UP*3,LEFT*6,UP*3,UP*3,LEFT*3
+UP*3,UP*6,LEFT*6,UP*6,LEFT*6,LEFT*6,DOWN*6,DOWN*6
+RIGHT*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,LEFT*3,LEFT*3
+LEFT*3,LEFT*3,DOWN*6
+# out toward 61,53
+UP*3,RIGHT*3,RIGHT*3,RIGHT*3,UP*6,UP*3
+UP*3,UP*3,UP*3,UP*3,RIGHT*6,RIGHT*3
+UP*3,RIGHT*3,RIGHT*3,RIGHT*3,DOWN*6,RIGHT*3
+LEFT*3,UP*3,UP*3,UP*3,RIGHT*6,RIGHT*3
+UP*3,RIGHT*3,RIGHT*3,RIGHT*3,DOWN*6,RIGHT*3
+DOWN*3,RIGHT*3,RIGHT*6,RIGHT*3,RIGHT*6,RIGHT*3
+DOWN*3,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+DOWN*3,DOWN*3,DOWN*3,RIGHT*3,RIGHT*6,RIGHT*3
+DOWN*3,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+RIGHT*3,RIGHT*3,DOWN*3,RIGHT*3,RIGHT*6,RIGHT*3
+DOWN*3,RIGHT*3,DOWN*3,RIGHT*3,RIGHT*6,RIGHT*3
+DOWN*3,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*3,UP*6,RIGHT*3
+UP*3,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+DOWN*3,RIGHT*3,RIGHT*3
+RIGHT*3
+DOWN,_*3
+_*15
+UP,_*3
+# GATHER at 61,53
+UP*3
+_*15
+DOWN,_*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: GATHER
+A,_*6
+# GATHER at 60,57
+DOWN*3,DOWN*3,DOWN*3,LEFT*3,DOWN*6
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: GATHER
+DOWN,_*3,A,_*6
+UP,_*3
+# back to the camp
+UP*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3,LEFT*3,LEFT*3
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3
+UP*3,UP*3,UP*3,UP*3,UP*6
+_*15
+# speed 16x
+X,_*2
+# 16x
+_*60
+# speed 4x
+X,_*2,X,_*2,X,_*2
+DOWN,_*3
+# into the camp
+DOWN*3
+_*15
+A,_*6
+# HERE: EAT
+DOWN,_*3,A,_*6
+# eat
+_*1200
+# speed 16x
+X,_*2
+# 16x
+_*60
+# speed 4x
+X,_*2,X,_*2,X,_*2
+# to the water
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,DOWN*3,DOWN*6,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6
+_*15
+A,_*6
+# HERE: DRINK
+DOWN,_*3,DOWN,_*3,A,_*6
+# drinking
+_*900
+LEFT,_*3
+# into the camp
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,UP*6,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3,UP*6
+UP*3
+_*15
+DOWN,_*3
+DOWN*3
+_*15
+A,_*6
+# HERE: SLEEP
+DOWN,_*3,A,_*6
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# speed 16x
+X,_*2
+# 16x
+_*60
+# speed 4x
+X,_*2,X,_*2,X,_*2
+LEFT,_*3
+# CHOP at 40,58
+LEFT*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,DOWN*3,DOWN*3,DOWN*3
+DOWN*3,DOWN*3,DOWN*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,DOWN*3
+DOWN*3,DOWN*3,DOWN*3
+DOWN*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: CHOP
+DOWN,_*3,A,_*6
+UP,_*3
+# CHOP at 28,41
+UP*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3,LEFT*3,LEFT*3
+UP*3,UP*3,UP*3,UP*3,LEFT*6,UP*3,UP*3,UP*3
+LEFT*3,UP*3,UP*3,UP*3,LEFT*6,UP*3,UP*3,LEFT*3
+UP*3,UP*6,LEFT*6,UP*6,LEFT*6,LEFT*6,UP*6,UP*6
+UP*3,RIGHT*3
+RIGHT*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,_*4
+A,_*6
+# VERB: CHOP
+DOWN,_*3,A,_*6
+# CHOP at 38,32
+RIGHT*3,RIGHT*3,UP*3,UP*3,UP*6,UP*3,UP*3,UP*3
+UP*3,UP*3,UP*3,RIGHT*3,RIGHT*6,RIGHT*3,RIGHT*3,RIGHT*3
+UP*3,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3,RIGHT*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+LEFT,_*2,LEFT,_*2,LEFT,_*2,LEFT,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,_*4
+A,_*6
+# VERB: CHOP
+DOWN,_*3,DOWN,_*3,A,_*6
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+# wait for the tide to turn before going out
+_*40
+DOWN,_*3
+# out toward 57,32
+DOWN*3,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3
+# to the water
+UP*3,UP*3,UP*3,UP*3,UP*6,RIGHT*3,RIGHT*3,RIGHT*3,RIGHT*6,RIGHT*3,RIGHT*3,UP*3
+UP*3
+RIGHT,_*3
+_*15
+DOWN,_*3
+_*18
+A,_*6
+# HERE: DRINK
+DOWN,_*3,DOWN,_*3,DOWN,_*3,A,_*6
+# drinking
+_*900
+DOWN*3,DOWN*3,DOWN*6,DOWN*3,RIGHT*6,RIGHT*3
+RIGHT*3,RIGHT*3,RIGHT*3,DOWN*3,DOWN*6,RIGHT*3
+RIGHT*3,UP*3,RIGHT*3,RIGHT*3
+_*15
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,UP,_*2,UP,_*2,UP,_*2,UP,_*2,_*4
+A,_*6
+# VERB: RAKE
+A,_*6
+LEFT,_*3
+# GATHER at 51,31
+LEFT*3,LEFT*3,UP*3,UP*3,LEFT*6,LEFT*3,LEFT*3
+DOWN,_*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: GATHER
+DOWN,_*3,A,_*6
+# GATHER at 61,31
+DOWN*3,DOWN*3,DOWN*3,RIGHT*3,RIGHT*6,RIGHT*3,RIGHT*3,RIGHT*3
+RIGHT*3,RIGHT*3,RIGHT*3,UP*3,RIGHT*6,RIGHT*3,UP*3
+UP*3
+_*15
+UP*3
+_*15
+A,_*6
+# HERE: DESIGNATE
+DOWN,_*3,A,_*6
+RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,RIGHT,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,DOWN,_*2,_*4
+A,_*6
+# VERB: GATHER
+DOWN,_*3,A,_*6
+DOWN,_*3
+# back to the camp
+DOWN*3,LEFT*3,LEFT*3,DOWN*3,LEFT*6,LEFT*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3,LEFT*3,LEFT*3
+DOWN*3,LEFT*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3,LEFT*3,LEFT*3,LEFT*6,LEFT*3,LEFT*3,DOWN*3
+DOWN*3,DOWN*3,DOWN*3,LEFT*3,LEFT*6,LEFT*3,LEFT*3,DOWN*3,DOWN*6,DOWN*3,DOWN*3,DOWN*3
+DOWN*3
+_*15
+# speed 16x
+X,_*2
+# 16x
+_*60
+# the ENDURE card: A
+_*40,A,_*2
+# speed 4x
+X,_*2,X,_*2,X,_*2
+# speed 16x
+X,_*2
+# 16x
+_*60
+# speed 4x
+X,_*2,X,_*2,X,_*2
+# speed 16x
+X,_*2
+# 16x
+_*60
+# speed 4x
+X,_*2,X,_*2,X,_*2
+# into the camp
+DOWN*3
+_*15
+A,_*6
+# HERE: EAT
+DOWN,_*3,A,_*6
+# eat
+_*1200
+# speed 16x
+X,_*2
+# 16x
+_*60
+# speed 4x
+X,_*2,X,_*2,X,_*2
+_*15
+A,_*6
+# HERE: SLEEP
+DOWN,_*3,A,_*6
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# sleeping
+_*150
+# speed 16x
+X,_*2,X,_*2,X,_*2

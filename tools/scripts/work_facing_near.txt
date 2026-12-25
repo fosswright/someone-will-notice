@@ -1,0 +1,27 @@
+# Seed 1234: the leader works in each facing, for the work animations.
+# He CHOPs the tree beside him from its west, south and east (B stops the
+# work before each move), then walks to the rock at 27,63 and QUARRYs it
+# from the north. Shots: two swing frames per facing (make shot: work_*).
+_*2,A,_*2,A,_*4
+L1,_*6
+RIGHT,_*3
+# CHOP facing RIGHT from 14,63 (the tree at 15,63): HERE, the verb, two swing frames
+A,_*6,A,_*40
+_*18
+_*18
+B,_*3,DOWN,_*3,DOWN,_*17,RIGHT,_*3,RIGHT,_*17,UP,_*3
+# CHOP facing UP from 15,64: HERE, the verb, two swing frames
+A,_*6,A,_*40
+_*18
+_*18
+B,_*3,RIGHT,_*3,RIGHT,_*17,UP,_*3,UP,_*17,LEFT,_*3
+# CHOP facing LEFT from 16,63: HERE, the verb, two swing frames
+A,_*6,A,_*40
+_*18
+_*18
+B,_*3,UP,_*3,UP,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,DOWN,_*3
+# QUARRY facing DOWN from 27,62 (the rock at 27,63): HERE, the verb, two swing frames
+A,_*6,A,_*40
+_*18
+_*18
+_*4

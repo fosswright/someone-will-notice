@@ -1,0 +1,35 @@
+# drown: seed 27, VENREACH, HAND-AUTHORED. The leader walks out at low water
+# onto a low bar and stands there while the flood comes in; nobody saves him.
+#
+# THE CLAIM THIS SCRIPT IS: the tide's own warnings and its killing are one
+# mechanism, and it still works when the player does nothing about it. The
+# sim, not an injection, says WAY_HOME_CLOSING while he is still dry (tick
+# 2,577), CUT_OFF once the water has closed round him (about 2,840), and then
+# drowns him (tick 3,971). He is alone -- nobody has been rallied -- so his
+# death is the colony's and the card is FALL_ALL (FALL_LEADER is only
+# read from an older save now).
+#
+# HAND-AUTHORED rather than recorded: a harness that walks home on
+# WATER_AT_FEET always outpaces the tide, so the autoplay "drown" was the
+# same run as way_home. This puts him where the water wins and leaves him.
+#
+# SEED 27 because it is way_home's island. This island wakes on the ebb of a
+# spring whose high water was before the run, so the first flood it sees is a
+# NEAP: low 3 at tick 766, high 6 at 3,871. Band-0 flats stay under it for
+# days, so he goes to the 92,20 bar instead, band 4 ringed by lower ground: dry
+# at the low, the way off it gone at the next band, deep at the high, with
+# nowhere higher to climb. It is a neap's drowning, not a spring's. Walk from
+# 79,11 over ground the low leaves dry (band 3 and up); he sets out as the
+# ebb bottoms, because a tap a tile fails on wet ground.
+#
+# NEW, the waking card, then the walk at 1x.
+_*2,A,_*2,A,_*4
+# Wait out the ebb at 1x, then the walk.
+_*1650
+UP,_*3,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,UP,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,UP,_*3,UP,_*17,RIGHT,_*3,RIGHT,_*17,UP,_*3,UP,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17,DOWN,_*3,DOWN,_*17,DOWN,_*17,DOWN,_*17,DOWN,_*17,RIGHT,_*3,RIGHT,_*17,RIGHT,_*17,RIGHT,_*17
+_*10
+# 4x to wait for the flood; the critical shout at tick 2,577 drops it to 1x
+# and nobody presses X again. He drowns near frame 8,150; the end leaves the
+# FALL_ALL card up for a while.
+X,_*2,X,_*2
+_*7574

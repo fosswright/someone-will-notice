@@ -1,0 +1,49 @@
+# Build artifacts
+*.o
+*.d
+notice
+notice-miyoo
+tools/fbprobe
+tools/*.bin
+
+# Generated assets -- source PNGs in assets/src/ are the truth (spec 12.4)
+assets/tiles.bin
+assets/font.bin
+dist/Someone Will Notice/notice
+dist/Someone Will Notice/assets/
+
+# Editor / OS
+*.swp
+.DS_Store
+compile_commands.json
+
+# P0.7 input probe binary (ARM, cross-compiled)
+tools/evread
+tools/rendertest
+
+# Build tree
+build/
+
+# Python byte-cache from repo tools. NOT cosmetic: tools/ is watched by
+# tools/devstale.sh, so an untracked .pyc reads as a determinism-relevant
+# change and flips make check to STALE. Observed 2026-09-01 from a pack2bin run.
+__pycache__/
+*.pyc
+
+# EXTRACTED SOURCE PACKS. The .zip files are the tracked truth (see
+# assets/packs/PROVENANCE.md); pack2bin.py reads from directories extracted
+# beside them, and those are a build artifact. Untracked AND unignored, they
+# are hundreds of PNGs one `git add -A` away from the history -- the same class
+# as the tracked .pyc M21 had to unpick, caught this time before it landed.
+assets/packs/*-x/
+.deps/
+
+# The game's runtime files, written to the working directory
+save.dat
+chronicle.bin
+save.dat.tmp
+settings.txt
+dist/*.zip
+dist/*.tar.gz
+toolchain/pc/*.tar.gz
+local.mk
